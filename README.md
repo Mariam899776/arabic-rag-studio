@@ -9,8 +9,15 @@ Built and measured by **Mariam Shebl** &lt;mariam230103201@sut.edu.eg&gt;.
 **Live demo:** https://mariam899776.github.io/arabic-rag-studio/
 
 Everything runs in the browser. There is no server, no API key and no paid service: the index is
-precomputed at build time and the embedding model (multilingual e5, 4-bit, ~30 MB) is downloaded
-once by the visitor and cached.
+precomputed at build time and the embedding model is downloaded once by the visitor and cached in
+the browser.
+
+The model is multilingual e5 small, fetched from Hugging Face on first visit. The file this build
+asks for (`dtype: q4`) is 399 MB, which is a long wait on a phone. So the page does not wait for it:
+keyword search answers the first question immediately, the model loads in the background, and the
+status line changes to "Semantic search on" when it is ready. Switching `dtype` to `quantized` takes
+that download to 118 MB and `q4f16` to 205 MB, at some cost in retrieval quality that the numbers
+below have not measured yet.
 
 ![The chat, answering an Arabic question with two page citations](docs/screenshot-live-answer.png)
 

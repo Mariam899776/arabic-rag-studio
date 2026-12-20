@@ -76,15 +76,14 @@ export default function Chat({ engine, embedder, embedderState, documents, index
           {documents.length} Arabic documents, {index.meta.chunks} chunks. Keyword search plus meaning search, reranked before a page is chosen. Every answer carries the document and the page it came from.
         </p>
         <div className="engine-status">
-          {embedderState.status === 'ready' && <span className="pill ok">Semantic search ready</span>}
-          {embedderState.status === 'loading' && (
-            <span className="pill">
-              Loading the search model ({pct(embedderState.progress)}), keyword search only for now
-            </span>
+          {embedderState.status === 'ready' && (
+            <span className="pill ok">Semantic search on: keyword and meaning, reranked</span>
           )}
-          {embedderState.status === 'idle' && <span className="pill">Starting the model download…</span>}
+          {(embedderState.status === 'loading' || embedderState.status === 'idle') && (
+            <span className="pill">Keyword search is ready. Semantic search is loading in the background.</span>
+          )}
           {embedderState.status === 'error' && (
-            <span className="pill warn">The model would not load, keyword search still works</span>
+            <span className="pill warn">Semantic search could not load, keyword search still works</span>
           )}
         </div>
       </section>
