@@ -11,7 +11,7 @@ describe('BM25', () => {
   it('ranks the document containing the query terms first', () => {
     const index = new BM25Index(docs);
     const results = index.search(['حوسبه', 'سحاب']);
-    expect(results[0].index).toBe(1);
+    expect(results[0]!.index).toBe(1);
   });
 
   it('returns nothing for unknown terms', () => {
@@ -27,8 +27,8 @@ describe('BM25', () => {
 
   it('gives a higher score to a rarer term match', () => {
     const index = new BM25Index(docs);
-    const rare = index.search(['شبك'])[0];
-    const common = index.search(['تعلم'])[0];
+    const rare = index.search(['شبك'])[0]!;
+    const common = index.search(['تعلم'])[0]!;
     expect(rare.score).toBeGreaterThan(common.score);
   });
 });
@@ -39,9 +39,9 @@ describe('reciprocal rank fusion', () => {
       ['a', 'b', 'c'],
       ['b', 'a', 'd'],
     ]);
-    expect(fused.get('a')).toBeGreaterThan(fused.get('c'));
-    expect(fused.get('b')).toBeGreaterThan(fused.get('d'));
-    expect(fused.get('a')).toBeCloseTo(fused.get('b'), 5);
+    expect(fused.get('a')!).toBeGreaterThan(fused.get('c')!);
+    expect(fused.get('b')!).toBeGreaterThan(fused.get('d')!);
+    expect(fused.get('a')!).toBeCloseTo(fused.get('b')!, 5);
   });
 });
 
