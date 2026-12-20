@@ -1,0 +1,7 @@
+{
+  "refusalThreshold": 0.68,
+  "devBalancedAccuracy": 1,
+  "rerankModel": "Xenova/bge-reranker-base",
+  "calibratedAt": "2026-12-20T04:16:19.874Z",
+  "fallbackThreshold": 0.68
+}

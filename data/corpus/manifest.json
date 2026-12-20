@@ -1,0 +1,136 @@
+{
+  "documents": [
+    {
+      "id": "artificial-intelligence",
+      "slug": "artificial-intelligence",
+      "title": "ذكاء اصطناعي",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 46,
+      "characters": 40180,
+      "sha256": "8aeb0c3b66b4c29d",
+      "file": "/corpus/artificial-intelligence.pdf"
+    },
+    {
+      "id": "machine-learning",
+      "slug": "machine-learning",
+      "title": "تعلم الآلة",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A2%D9%84%D8%A9",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 3,
+      "characters": 2417,
+      "sha256": "14b442dcfe5604b4",
+      "file": "/corpus/machine-learning.pdf"
+    },
+    {
+      "id": "deep-learning",
+      "slug": "deep-learning",
+      "title": "تعلم عميق",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D9%84%D9%85_%D8%B9%D9%85%D9%8A%D9%82",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 49,
+      "characters": 42825,
+      "sha256": "18a69cacbb88f83e",
+      "file": "/corpus/deep-learning.pdf"
+    },
+    {
+      "id": "neural-networks",
+      "slug": "neural-networks",
+      "title": "شبكة عصبونية اصطناعية",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9_%D8%B9%D8%B5%D8%A8%D9%88%D9%86%D9%8A%D8%A9_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 31,
+      "characters": 26472,
+      "sha256": "0cfd86008d2ef13e",
+      "file": "/corpus/neural-networks.pdf"
+    },
+    {
+      "id": "natural-language-processing",
+      "slug": "natural-language-processing",
+      "title": "معالجة اللغات الطبيعية",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 15,
+      "characters": 11622,
+      "sha256": "ed686ea5268949a1",
+      "file": "/corpus/natural-language-processing.pdf"
+    },
+    {
+      "id": "information-retrieval",
+      "slug": "information-retrieval",
+      "title": "استرجاع المعلومات",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 7,
+      "characters": 6240,
+      "sha256": "2cbef81da750915d",
+      "file": "/corpus/information-retrieval.pdf"
+    },
+    {
+      "id": "generative-ai",
+      "slug": "generative-ai",
+      "title": "ذكاء اصطناعي توليدي",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A_%D8%A7%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF%D9%8A",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 37,
+      "characters": 33096,
+      "sha256": "0bedef73198b426d",
+      "file": "/corpus/generative-ai.pdf"
+    },
+    {
+      "id": "big-data",
+      "slug": "big-data",
+      "title": "بيانات ضخمة",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%B6%D8%AE%D9%85%D8%A9",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 52,
+      "characters": 45782,
+      "sha256": "824236b566635616",
+      "file": "/corpus/big-data.pdf"
+    },
+    {
+      "id": "unsupervised-learning",
+      "slug": "unsupervised-learning",
+      "title": "تعلم غير مراقب",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D9%84%D9%85_%D8%BA%D9%8A%D8%B1_%D9%85%D8%B1%D8%A7%D9%82%D8%A8",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 3,
+      "characters": 1724,
+      "sha256": "59afa716e35f0533",
+      "file": "/corpus/unsupervised-learning.pdf"
+    },
+    {
+      "id": "cloud-computing",
+      "slug": "cloud-computing",
+      "title": "حوسبة سحابية",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%B3%D8%A8%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8%D9%8A%D8%A9",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 41,
+      "characters": 35931,
+      "sha256": "5039bc793fefec29",
+      "file": "/corpus/cloud-computing.pdf"
+    },
+    {
+      "id": "data-science",
+      "slug": "data-science",
+      "title": "علم البيانات",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 10,
+      "characters": 7668,
+      "sha256": "d3168dcb2e23f544",
+      "file": "/corpus/data-science.pdf"
+    },
+    {
+      "id": "large-language-models",
+      "slug": "large-language-models",
+      "title": "نموذج لغوي كبير",
+      "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%88%D8%B0%D8%AC_%D9%84%D8%BA%D9%88%D9%8A_%D9%83%D8%A8%D9%8A%D8%B1",
+      "license": "CC BY-SA 4.0 (Arabic Wikipedia)",
+      "pages": 35,
+      "characters": 33298,
+      "sha256": "8b8f38a0ed385734",
+      "file": "/corpus/large-language-models.pdf"
+    }
+  ]
+}

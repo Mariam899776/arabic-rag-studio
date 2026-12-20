@@ -1,0 +1,31 @@
+{
+  "featureNames": [
+    "rrfNormalised",
+    "denseScore",
+    "bm25Log",
+    "termCoverage",
+    "exactPhrase",
+    "bigramOverlap",
+    "proximity",
+    "titleMatch",
+    "lengthNorm",
+    "fusionRank"
+  ],
+  "weights": [
+    0.30279,
+    -0.04925,
+    0.70327,
+    2.07466,
+    3.6387,
+    2.71557,
+    1.21694,
+    -0.01051,
+    0.02255,
+    1.34636
+  ],
+  "bias": -7.33756,
+  "trainedAt": "2026-12-20T04:16:13.512Z",
+  "trainingPairs": 4204,
+  "validationAuc": 1,
+  "note": "Logistic ranker over retrieval features, trained on synthetic Arabic questions drawn from the corpus."
+}

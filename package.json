@@ -1,0 +1,39 @@
+{
+  "name": "arabic-rag-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Arabic-first hybrid RAG with reranking, citations and a measured evaluation harness",
+  "author": "Mariam Shebl <mariam230103201@sut.edu.eg>",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "corpus": "tsx scripts/build-corpus.ts",
+    "index": "tsx scripts/build-index.ts",
+    "eval": "tsx scripts/run-eval.ts",
+    "prepare-model": "tsx scripts/prepare-model.ts",
+    "dev:server": "tsx watch src/server/main.ts",
+    "dev:client": "vite",
+    "build": "node scripts/prepare-public.mjs && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "tsx src/server/main.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.3.3",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
