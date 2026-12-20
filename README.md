@@ -12,6 +12,8 @@ Everything runs in the browser. There is no server, no API key and no paid servi
 precomputed at build time and the embedding model (multilingual e5, 4-bit, ~30 MB) is downloaded
 once by the visitor and cached.
 
+![The chat, answering an Arabic question with two page citations](docs/screenshot-live-answer.png)
+
 ---
 
 ## What it does
@@ -32,6 +34,8 @@ once by the visitor and cached.
 
 There is no generative model in the answer path. Answers are extracted quotes, so the failure mode
 is "picked the wrong passage", never "invented a fact".
+
+![The operations report with the measured scores](docs/screenshot-admin.png)
 
 ---
 

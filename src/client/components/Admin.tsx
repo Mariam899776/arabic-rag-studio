@@ -93,19 +93,22 @@ export default function Admin({ index }: { index: LoadedIndex }) {
                 </tr>
               </thead>
               <tbody>
-                {rows.map((row) => (
-                  <tr key={row.mode} className={row.mode === 'hybrid-rerank' ? 'best' : ''}>
-                    <td>{MODE_LABEL[row.mode] ?? row.mode}</td>
-                    <td>{pct(row.recallAt1)}</td>
-                    <td>{pct(row.recallAt5)}</td>
-                    <td>{row.mrr.toFixed(3)}</td>
-                    <td>{row.citationAccuracy ? pct(row.citationAccuracy) : '—'}</td>
-                    <td>{row.answerAccuracy ? pct(row.answerAccuracy) : '—'}</td>
-                    <td>{pct(row.refusalAccuracy)}</td>
-                    <td>{pct(row.falseRefusalRate)}</td>
-                    <td>{row.latencyP50Ms} ms</td>
-                  </tr>
-                ))}
+                {rows.map((row) => {
+                  const served = row.mode === 'hybrid-rerank';
+                  return (
+                    <tr key={row.mode} className={served ? 'best' : ''}>
+                      <td>{MODE_LABEL[row.mode] ?? row.mode}</td>
+                      <td>{pct(row.recallAt1)}</td>
+                      <td>{pct(row.recallAt5)}</td>
+                      <td>{row.mrr.toFixed(3)}</td>
+                      <td>{served ? pct(row.citationAccuracy) : '—'}</td>
+                      <td>{served ? pct(row.answerAccuracy) : '—'}</td>
+                      <td>{served ? pct(row.refusalAccuracy) : '—'}</td>
+                      <td>{served ? pct(row.falseRefusalRate) : '—'}</td>
+                      <td>{row.latencyP50Ms} ms</td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
             <p className="muted">
