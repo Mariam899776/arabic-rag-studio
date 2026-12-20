@@ -71,28 +71,27 @@ export default function Chat({ engine, embedder, embedderState, documents, index
   return (
     <main className="chat">
       <section className="hero">
-        <h1>اسأل عن أي حاجة في المستندات</h1>
+        <h1>Ask anything in the documents</h1>
         <p>
-          {documents.length} مستند عربي، {index.meta.chunks} مقطع، بحث بالكلمات + بحث بالمعنى، وإعادة ترتيب قبل ما تختار الصفحة. كل
-          إجابة معاها المستند والصفحة اللي اتاخدت منها.
+          {documents.length} Arabic documents, {index.meta.chunks} chunks. Keyword search plus meaning search, reranked before a page is chosen. Every answer carries the document and the page it came from.
         </p>
         <div className="engine-status">
-          {embedderState.status === 'ready' && <span className="pill ok">البحث الذكي جاهز</span>}
+          {embedderState.status === 'ready' && <span className="pill ok">Semantic search ready</span>}
           {embedderState.status === 'loading' && (
             <span className="pill">
-              بنحمّل نموذج البحث ({pct(embedderState.progress)}) — دلوقتي بندور بالكلمات بس
+              Loading the search model ({pct(embedderState.progress)}), keyword search only for now
             </span>
           )}
-          {embedderState.status === 'idle' && <span className="pill">بنبدأ تحميل النموذج…</span>}
+          {embedderState.status === 'idle' && <span className="pill">Starting the model download…</span>}
           {embedderState.status === 'error' && (
-            <span className="pill warn">النموذج مش راضي يتحمل — البحث بالكلمات شغال</span>
+            <span className="pill warn">The model would not load, keyword search still works</span>
           )}
         </div>
       </section>
 
       <section className="threshold">
         <label>
-          عتبة الرفض: <strong>{threshold.toFixed(2)}</strong>
+          Refusal threshold: <strong>{threshold.toFixed(2)}</strong>
           <input
             type="range"
             min={0.3}
@@ -103,7 +102,7 @@ export default function Chat({ engine, embedder, embedderState, documents, index
           />
         </label>
         <span>
-          العتبة الافتراضية اتحسبت على مجموعة تطوير منفصلة. كل ما ترفعها النظام يرفض أكتر — جرّب سؤال بره الموضوع وشوف الفرق.
+          The default threshold was tuned on a separate development set. Raise it and the system refuses more often; try an off-topic question and watch the difference.
         </span>
       </section>
 
@@ -120,20 +119,20 @@ export default function Chat({ engine, embedder, embedderState, documents, index
       <section className="turns">
         {turns.map((turn) => (
           <article key={turn.id} className="turn">
-            <div className="bubble question">{turn.question}</div>
+            <div className="bubble question" dir="rtl">{turn.question}</div>
             <div className={`bubble answer ${turn.answer.refused ? 'refused' : ''}`}>
               {turn.answer.refused ? (
                 <>
                   <div className="answer-head">
-                    <span className="badge refused-badge">مفيش إجابة في المستندات</span>
+                    <span className="badge refused-badge">No answer in the documents</span>
                   </div>
-                  <p>{turn.answer.answer}</p>
+                  <p dir="rtl">{turn.answer.answer}</p>
                   {turn.answer.hits.length > 0 && (
                     <div className="closest">
-                      <span>أقرب حاجة لقيتها (مش إجابة):</span>
+                      <span>Closest passages found, not an answer:</span>
                       {turn.answer.hits.slice(0, 3).map((hit) => (
                         <a key={`${hit.docId}-${hit.page}`} href={`corpus/${hit.docId}.pdf#page=${hit.page}`} target="_blank" rel="noreferrer">
-                          {hit.docTitle} — صفحة {hit.page}
+                          <span dir="rtl">{hit.docTitle}</span> · page {hit.page}
                         </a>
                       ))}
                     </div>
@@ -142,12 +141,12 @@ export default function Chat({ engine, embedder, embedderState, documents, index
               ) : (
                 <>
                   <div className="answer-head">
-                    <span className="badge">إجابة من المستندات</span>
-                    <span className="confidence" title="درجة الثقة = تغطية مفردات السؤال + تغطية الصفحة + القرب الدلالي">
-                      ثقة {pct(turn.answer.confidence)}
+                    <span className="badge">Answer from the documents</span>
+                    <span className="confidence" title="Confidence = question term coverage + page coverage + semantic proximity">
+                      confidence {pct(turn.answer.confidence)}
                     </span>
                   </div>
-                  <blockquote>{turn.answer.answer}</blockquote>
+                  <blockquote dir="rtl">{turn.answer.answer}</blockquote>
                   <div className="citations">
                     {turn.answer.citations.map((citation, i) => (
                       <a
@@ -159,8 +158,8 @@ export default function Chat({ engine, embedder, embedderState, documents, index
                       >
                         <span className="citation-index">[{i + 1}]</span>
                         <span>
-                          <strong>{citation.docTitle}</strong>
-                          <small>صفحة {citation.page}</small>
+                          <strong dir="rtl">{citation.docTitle}</strong>
+                          <small>page {citation.page}</small>
                         </span>
                       </a>
                     ))}
@@ -169,7 +168,7 @@ export default function Chat({ engine, embedder, embedderState, documents, index
               )}
 
               <button className="trace-toggle" onClick={() => setOpenTrace(openTrace === turn.id ? null : turn.id)}>
-                {openTrace === turn.id ? 'اقفل تفاصيل الاسترجاع' : 'ليه الإجابة دي؟ شوف تفاصيل الاسترجاع'}
+                {openTrace === turn.id ? 'Hide retrieval details' : 'Why this answer? Show retrieval details'}
               </button>
 
               {openTrace === turn.id && (
@@ -178,19 +177,19 @@ export default function Chat({ engine, embedder, embedderState, documents, index
                     <thead>
                       <tr>
                         <th>#</th>
-                        <th>المستند</th>
-                        <th>صفحة</th>
+                        <th>Document</th>
+                        <th>Page</th>
                         <th>BM25</th>
-                        <th>تشابه</th>
+                        <th>Dense</th>
                         <th>RRF</th>
-                        <th>إعادة ترتيب</th>
+                        <th>Rerank</th>
                       </tr>
                     </thead>
                     <tbody>
                       {turn.answer.hits.map((hit) => (
                         <tr key={hit.chunkId} className={hit.rank === 1 ? 'top' : ''}>
                           <td>{hit.rank}</td>
-                          <td>{hit.docTitle}</td>
+                          <td dir="rtl">{hit.docTitle}</td>
                           <td>{hit.page}</td>
                           <td>{hit.bm25.toFixed(2)}</td>
                           <td>{hit.dense.toFixed(3)}</td>
@@ -201,13 +200,13 @@ export default function Chat({ engine, embedder, embedderState, documents, index
                     </tbody>
                   </table>
                   <p className="timing">
-                    {turn.mode === 'hybrid-rerank' ? 'بحث هجين + إعادة ترتيب' : 'بحث بالكلمات (النموذج لسه بيتحمل)'} ·{' '}
-                    {turn.elapsedMs} مللي ثانية · عتبة الرفض {turn.mode === 'hybrid-rerank' ? threshold.toFixed(2) : 'معطلة'}
+                    {turn.mode === 'hybrid-rerank' ? 'Hybrid search + reranking' : 'Keyword search (model still loading)'} ·{' '}
+                    {turn.elapsedMs} ms · refusal threshold {turn.mode === 'hybrid-rerank' ? threshold.toFixed(2)  : 'off'}
                   </p>
                   {turn.answer.hits[0] && (
                     <details>
-                      <summary>نص الصفحة اللي اتاخدت منها الإجابة</summary>
-                      <p className="page-text">{turn.answer.hits[0].text}</p>
+                      <summary>Text of the page the answer came from</summary>
+                      <p className="page-text" dir="rtl">{turn.answer.hits[0].text}</p>
                     </details>
                   )}
                 </div>
@@ -217,7 +216,7 @@ export default function Chat({ engine, embedder, embedderState, documents, index
         ))}
         {busy && (
           <div className="bubble answer loading">
-            <div className="spinner small" /> بندور في المستندات…
+            <div className="spinner small" /> Searching the documents…
           </div>
         )}
         <div ref={endRef} />
@@ -233,11 +232,11 @@ export default function Chat({ engine, embedder, embedderState, documents, index
         <input
           value={question}
           onChange={(event) => setQuestion(event.target.value)}
-          placeholder="اكتب سؤالك بالمصري أو بالفصحى…"
-          aria-label="سؤالك"
+          placeholder="Ask in Arabic, Egyptian or standard…"
+          aria-label="Your question"
         />
         <button type="submit" disabled={busy || !question.trim()}>
-          اسأل
+          Ask
         </button>
       </form>
 

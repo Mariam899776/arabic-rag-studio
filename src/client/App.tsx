@@ -18,7 +18,7 @@ function routeFromHash(): Route {
 export default function App() {
   const [index, setIndex] = useState<LoadedIndex | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [status, setStatus] = useState('بنجهز كل حاجة…');
+  const [status, setStatus] = useState('Setting things up…');
   const [route, setRoute] = useState<Route>(routeFromHash);
   const [embedderState, setEmbedderState] = useState<{ status: string; progress: number }>({ status: 'idle', progress: 0 });
 
@@ -54,20 +54,20 @@ export default function App() {
         <a className="brand" href="#/">
           <span className="brand-mark">◧</span>
           <span>
-            <strong>مساعد المستندات العربية</strong>
-            <small>بحث هجين + إعادة ترتيب + إحالات بصفحة</small>
+            <strong>Arabic Document Assistant</strong>
+            <small>Hybrid search, reranking, page citations</small>
           </span>
         </a>
         <nav>
-          <a className={route === 'chat' ? 'active' : ''} href="#/">المحادثة</a>
-          <a className={route === 'docs' ? 'active' : ''} href="#/docs">المستندات</a>
-          <a className={route === 'admin' ? 'active' : ''} href="#/admin">لوحة التشغيل</a>
+          <a className={route === 'chat' ? 'active' : ''} href="#/">Chat</a>
+          <a className={route === 'docs' ? 'active' : ''} href="#/docs">Documents</a>
+          <a className={route === 'admin' ? 'active' : ''} href="#/admin">Admin</a>
         </nav>
       </header>
 
       {error && (
         <main className="state-screen">
-          <h1>حصلت مشكلة في تحميل الفهرس</h1>
+          <h1>Could not load the index</h1>
           <p>{error}</p>
         </main>
       )}
@@ -75,7 +75,7 @@ export default function App() {
       {!error && !index && (
         <main className="state-screen">
           <div className="spinner" />
-          <h1>بنجهز المستندات</h1>
+          <h1>Preparing the documents</h1>
           <p>{status}</p>
         </main>
       )}
@@ -88,8 +88,7 @@ export default function App() {
 
       <footer className="footer">
         <span>
-          المستندات من ويكيبيديا العربية بترخيص CC BY-SA 4.0. الإجابات مقتبسة حرفياً من الصفحة المذكورة، والنظام بيرفض لما المستندات
-          مافيهاش إجابة.
+          Documents are from Arabic Wikipedia under CC BY-SA 4.0. Answers are quoted verbatim from the page cited, and the system refuses when the documents do not contain an answer.
         </span>
       </footer>
     </div>
