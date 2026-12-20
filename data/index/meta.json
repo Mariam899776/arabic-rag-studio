@@ -1,7 +1,7 @@
 {
   "embeddingModel": "Xenova/multilingual-e5-small",
   "dim": 384,
-  "builtAt": "2026-12-20T04:16:02.274Z",
+  "builtAt": "2026-12-20T23:59:02.344Z",
   "chunks": 749,
   "pages": 329,
   "corpusHash": "215bd863f36fe888"

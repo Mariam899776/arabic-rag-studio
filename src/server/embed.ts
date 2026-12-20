@@ -9,7 +9,7 @@
 import { env, pipeline } from '@huggingface/transformers';
 
 env.cacheDir = process.env.TRANSFORMERS_CACHE ?? '.cache/transformers';
-const DTYPE = (process.env.EMBEDDING_DTYPE ?? 'q4') as 'q4' | 'q8' | 'fp32' | 'int8';
+const DTYPE = (process.env.EMBEDDING_DTYPE ?? 'q8') as 'q4' | 'q8' | 'fp32' | 'int8';
 env.allowRemoteModels = true;
 
 export const EMBEDDING_MODEL = process.env.EMBEDDING_MODEL ?? 'Xenova/multilingual-e5-small';

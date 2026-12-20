@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-20T04:16:19.874Z",
-  "createdAt": "2026-12-20T04:16:19.874Z",
+  "id": "2026-12-20T23:59:31.420Z",
+  "createdAt": "2026-12-20T23:59:31.421Z",
   "config": {
     "embeddingModel": "Xenova/multilingual-e5-small",
     "bm25": {
@@ -25,23 +25,23 @@
       "answerAccuracy": 0,
       "refusalAccuracy": 1,
       "falseRefusalRate": 0.6285714285714286,
-      "latencyP50Ms": 0,
-      "latencyP95Ms": 3
+      "latencyP50Ms": 1,
+      "latencyP95Ms": 2
     },
     {
       "mode": "dense",
       "questions": 44,
       "answerable": 35,
       "unanswerable": 9,
-      "recallAt1": 0.6285714285714286,
-      "recallAt5": 0.9428571428571428,
-      "mrr": 0.7547619047619046,
-      "citationAccuracy": 0.6,
+      "recallAt1": 0.6857142857142857,
+      "recallAt5": 0.9714285714285714,
+      "mrr": 0.7952380952380952,
+      "citationAccuracy": 0.6285714285714286,
       "answerAccuracy": 0,
-      "refusalAccuracy": 0.8888888888888888,
+      "refusalAccuracy": 0.7777777777777778,
       "falseRefusalRate": 0.08571428571428574,
-      "latencyP50Ms": 10,
-      "latencyP95Ms": 13
+      "latencyP50Ms": 9,
+      "latencyP95Ms": 16
     },
     {
       "mode": "hybrid",
@@ -50,13 +50,13 @@
       "unanswerable": 9,
       "recallAt1": 0.6857142857142857,
       "recallAt5": 0.9714285714285714,
-      "mrr": 0.8166666666666667,
+      "mrr": 0.8047619047619047,
       "citationAccuracy": 0.6285714285714286,
       "answerAccuracy": 0,
       "refusalAccuracy": 0.8888888888888888,
       "falseRefusalRate": 0.08571428571428574,
-      "latencyP50Ms": 10,
-      "latencyP95Ms": 13
+      "latencyP50Ms": 9,
+      "latencyP95Ms": 11
     },
     {
       "mode": "hybrid-rerank",
@@ -70,7 +70,7 @@
       "answerAccuracy": 0.6857142857142857,
       "refusalAccuracy": 0.8888888888888888,
       "falseRefusalRate": 0.08571428571428574,
-      "latencyP50Ms": 13,
+      "latencyP50Ms": 12,
       "latencyP95Ms": 15
     }
   ],
@@ -89,7 +89,7 @@
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
         "topPage": 1,
-        "latencyMs": 3
+        "latencyMs": 4
       },
       {
         "id": "q12",
@@ -104,7 +104,7 @@
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
         "topPage": 16,
-        "latencyMs": 3
+        "latencyMs": 1
       },
       {
         "id": "q13",
@@ -164,7 +164,7 @@
         "refusalCorrect": 0,
         "topDocId": "deep-learning",
         "topPage": 41,
-        "latencyMs": 4
+        "latencyMs": 1
       },
       {
         "id": "q17",
@@ -224,7 +224,7 @@
         "refusalCorrect": 0,
         "topDocId": "natural-language-processing",
         "topPage": 6,
-        "latencyMs": 0
+        "latencyMs": 2
       },
       {
         "id": "q21",
@@ -239,7 +239,7 @@
         "refusalCorrect": 0,
         "topDocId": "artificial-intelligence",
         "topPage": 19,
-        "latencyMs": 0
+        "latencyMs": 5
       },
       {
         "id": "q22",
@@ -254,7 +254,7 @@
         "refusalCorrect": 0,
         "topDocId": "natural-language-processing",
         "topPage": 11,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q23",
@@ -344,7 +344,7 @@
         "refusalCorrect": 0,
         "topDocId": "generative-ai",
         "topPage": 2,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q29",
@@ -359,7 +359,7 @@
         "refusalCorrect": 0,
         "topDocId": "generative-ai",
         "topPage": 13,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q30",
@@ -389,7 +389,7 @@
         "refusalCorrect": 0,
         "topDocId": "generative-ai",
         "topPage": 37,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q32",
@@ -449,7 +449,7 @@
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q36",
@@ -464,7 +464,7 @@
         "refusalCorrect": 0,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q37",
@@ -479,7 +479,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 28,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q38",
@@ -509,7 +509,7 @@
         "refusalCorrect": 0,
         "topDocId": "cloud-computing",
         "topPage": 2,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       {
         "id": "q40",
@@ -524,7 +524,7 @@
         "refusalCorrect": 0,
         "topDocId": "data-science",
         "topPage": 2,
-        "latencyMs": 0
+        "latencyMs": 2
       },
       {
         "id": "q41",
@@ -539,7 +539,7 @@
         "refusalCorrect": 0,
         "topDocId": "deep-learning",
         "topPage": 42,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q42",
@@ -554,7 +554,7 @@
         "refusalCorrect": 0,
         "topDocId": "data-science",
         "topPage": 7,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q43",
@@ -569,7 +569,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 2,
-        "latencyMs": 1
+        "latencyMs": 2
       },
       {
         "id": "q44",
@@ -584,7 +584,7 @@
         "refusalCorrect": 0,
         "topDocId": "large-language-models",
         "topPage": 24,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q45",
@@ -614,7 +614,7 @@
         "refusalCorrect": 1,
         "topDocId": null,
         "topPage": null,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q47",
@@ -644,7 +644,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 28,
-        "latencyMs": 4
+        "latencyMs": 0
       },
       {
         "id": "q49",
@@ -689,7 +689,7 @@
         "refusalCorrect": 1,
         "topDocId": null,
         "topPage": null,
-        "latencyMs": 0
+        "latencyMs": 1
       },
       {
         "id": "q52",
@@ -719,7 +719,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 26,
-        "latencyMs": 1
+        "latencyMs": 0
       },
       {
         "id": "q54",
@@ -750,7 +750,7 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
-        "topPage": 12,
+        "topPage": 1,
         "latencyMs": 11
       },
       {
@@ -766,7 +766,7 @@
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
         "topPage": 16,
-        "latencyMs": 11
+        "latencyMs": 10
       },
       {
         "id": "q13",
@@ -781,7 +781,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q14",
@@ -796,7 +796,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 33,
-        "latencyMs": 12
+        "latencyMs": 11
       },
       {
         "id": "q15",
@@ -804,14 +804,14 @@
         "answerable": true,
         "refused": false,
         "recallAt1": 0,
-        "recallAt5": 0,
-        "mrr": 0,
+        "recallAt5": 1,
+        "mrr": 0.3333333333333333,
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 27,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q16",
@@ -841,7 +841,7 @@
         "refusalCorrect": 0,
         "topDocId": "neural-networks",
         "topPage": 11,
-        "latencyMs": 8
+        "latencyMs": 7
       },
       {
         "id": "q18",
@@ -856,7 +856,7 @@
         "refusalCorrect": 1,
         "topDocId": "neural-networks",
         "topPage": 21,
-        "latencyMs": 10
+        "latencyMs": 14
       },
       {
         "id": "q19",
@@ -871,22 +871,22 @@
         "refusalCorrect": 1,
         "topDocId": "neural-networks",
         "topPage": 31,
-        "latencyMs": 11
+        "latencyMs": 10
       },
       {
         "id": "q20",
         "question": "برنامج شردلو كان بيسأل المستخدم يوضح ايه؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 1,
+        "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 1,
-        "citationCorrect": 1,
+        "mrr": 0.5,
+        "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
-        "topPage": 6,
-        "latencyMs": 9
+        "topPage": 5,
+        "latencyMs": 8
       },
       {
         "id": "q21",
@@ -901,22 +901,22 @@
         "refusalCorrect": 0,
         "topDocId": "natural-language-processing",
         "topPage": 1,
-        "latencyMs": 9
+        "latencyMs": 7
       },
       {
         "id": "q22",
         "question": "سيناريو المطعم في معالجة اللغات الطبيعية بيوضح إيه؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 1,
+        "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 1,
-        "citationCorrect": 1,
+        "mrr": 0.3333333333333333,
+        "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
-        "topPage": 11,
-        "latencyMs": 16
+        "topPage": 10,
+        "latencyMs": 18
       },
       {
         "id": "q23",
@@ -946,7 +946,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 2,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q25",
@@ -991,7 +991,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 5,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q28",
@@ -1006,22 +1006,22 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 2,
-        "latencyMs": 11
+        "latencyMs": 9
       },
       {
         "id": "q29",
         "question": "ينفع أشغل نموذج 7 مليار معامل على راسبيري باي؟",
         "answerable": true,
         "refused": true,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.3333333333333333,
+        "mrr": 1,
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 0,
-        "topDocId": "cloud-computing",
-        "topPage": 15,
-        "latencyMs": 9
+        "topDocId": "generative-ai",
+        "topPage": 13,
+        "latencyMs": 8
       },
       {
         "id": "q30",
@@ -1036,7 +1036,7 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 25,
-        "latencyMs": 11
+        "latencyMs": 14
       },
       {
         "id": "q31",
@@ -1050,8 +1050,8 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
-        "topPage": 36,
-        "latencyMs": 20
+        "topPage": 2,
+        "latencyMs": 16
       },
       {
         "id": "q32",
@@ -1066,7 +1066,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 11,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q33",
@@ -1081,7 +1081,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 35,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q34",
@@ -1096,22 +1096,22 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 22,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q35",
         "question": "إيه الفرق بين التعلم غير المراقب والتعلم المراقب؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.5,
-        "citationCorrect": 0,
+        "mrr": 1,
+        "citationCorrect": 1,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
-        "topPage": 1,
-        "latencyMs": 10
+        "topPage": 2,
+        "latencyMs": 8
       },
       {
         "id": "q36",
@@ -1120,7 +1120,7 @@
         "refused": false,
         "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 0.3333333333333333,
+        "mrr": 0.25,
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
@@ -1141,7 +1141,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 28,
-        "latencyMs": 8
+        "latencyMs": 9
       },
       {
         "id": "q38",
@@ -1156,21 +1156,21 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 41,
-        "latencyMs": 10
+        "latencyMs": 22
       },
       {
         "id": "q39",
         "question": "إزاي بيتم تحديد مكان المستخدم في السحابة؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.3333333333333333,
-        "citationCorrect": 0,
+        "mrr": 1,
+        "citationCorrect": 1,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
-        "topPage": 12,
+        "topPage": 2,
         "latencyMs": 9
       },
       {
@@ -1186,7 +1186,7 @@
         "refusalCorrect": 1,
         "topDocId": "data-science",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q41",
@@ -1200,7 +1200,7 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "big-data",
-        "topPage": 42,
+        "topPage": 5,
         "latencyMs": 10
       },
       {
@@ -1208,15 +1208,15 @@
         "question": "اكتشاف المعرفة في البيانات بيعتمد على إيه؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.5,
-        "citationCorrect": 0,
+        "mrr": 1,
+        "citationCorrect": 1,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "data-science",
-        "topPage": 1,
-        "latencyMs": 9
+        "topPage": 7,
+        "latencyMs": 8
       },
       {
         "id": "q43",
@@ -1231,7 +1231,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q44",
@@ -1261,7 +1261,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 35,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q46",
@@ -1274,23 +1274,23 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 4,
-        "latencyMs": 9
+        "topDocId": "large-language-models",
+        "topPage": 18,
+        "latencyMs": 7
       },
       {
         "id": "q47",
         "question": "كام عدد سكان الزقازيق في 2026؟",
         "answerable": false,
-        "refused": true,
+        "refused": false,
         "recallAt1": 0,
         "recallAt5": 0,
         "mrr": 0,
         "citationCorrect": 0,
         "answerCorrect": 0,
-        "refusalCorrect": 1,
-        "topDocId": "big-data",
-        "topPage": 12,
+        "refusalCorrect": 0,
+        "topDocId": "large-language-models",
+        "topPage": 6,
         "latencyMs": 8
       },
       {
@@ -1304,9 +1304,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 32,
-        "latencyMs": 8
+        "topDocId": "information-retrieval",
+        "topPage": 5,
+        "latencyMs": 7
       },
       {
         "id": "q49",
@@ -1321,7 +1321,7 @@
         "refusalCorrect": 0,
         "topDocId": "big-data",
         "topPage": 31,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q50",
@@ -1336,7 +1336,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 15,
-        "latencyMs": 9
+        "latencyMs": 13
       },
       {
         "id": "q51",
@@ -1349,7 +1349,7 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "neural-networks",
+        "topDocId": "large-language-models",
         "topPage": 24,
         "latencyMs": 8
       },
@@ -1364,9 +1364,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "artificial-intelligence",
-        "topPage": 6,
-        "latencyMs": 9
+        "topDocId": "large-language-models",
+        "topPage": 4,
+        "latencyMs": 8
       },
       {
         "id": "q53",
@@ -1380,7 +1380,7 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
-        "topPage": 19,
+        "topPage": 1,
         "latencyMs": 11
       },
       {
@@ -1394,9 +1394,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "cloud-computing",
-        "topPage": 26,
-        "latencyMs": 10
+        "topDocId": "big-data",
+        "topPage": 21,
+        "latencyMs": 8
       }
     ],
     "hybrid": [
@@ -1443,7 +1443,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 6,
-        "latencyMs": 11
+        "latencyMs": 9
       },
       {
         "id": "q14",
@@ -1458,22 +1458,22 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 33,
-        "latencyMs": 14
+        "latencyMs": 12
       },
       {
         "id": "q15",
         "question": "إيه التقنية اللي كانت مستخدمة في التعرف على الكلام قبل الشبكات العصبية؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.5,
-        "citationCorrect": 0,
+        "mrr": 1,
+        "citationCorrect": 1,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
-        "topPage": 27,
-        "latencyMs": 15
+        "topPage": 17,
+        "latencyMs": 14
       },
       {
         "id": "q16",
@@ -1488,7 +1488,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 48,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q17",
@@ -1503,7 +1503,7 @@
         "refusalCorrect": 0,
         "topDocId": "neural-networks",
         "topPage": 11,
-        "latencyMs": 11
+        "latencyMs": 8
       },
       {
         "id": "q18",
@@ -1518,7 +1518,7 @@
         "refusalCorrect": 1,
         "topDocId": "neural-networks",
         "topPage": 21,
-        "latencyMs": 11
+        "latencyMs": 9
       },
       {
         "id": "q19",
@@ -1533,7 +1533,7 @@
         "refusalCorrect": 1,
         "topDocId": "neural-networks",
         "topPage": 31,
-        "latencyMs": 11
+        "latencyMs": 9
       },
       {
         "id": "q20",
@@ -1548,7 +1548,7 @@
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
         "topPage": 6,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q21",
@@ -1563,7 +1563,7 @@
         "refusalCorrect": 0,
         "topDocId": "artificial-intelligence",
         "topPage": 19,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q22",
@@ -1572,13 +1572,13 @@
         "refused": false,
         "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 0.5,
+        "mrr": 0.25,
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
-        "topPage": 1,
-        "latencyMs": 11
+        "topPage": 10,
+        "latencyMs": 10
       },
       {
         "id": "q23",
@@ -1593,7 +1593,7 @@
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
         "topPage": 2,
-        "latencyMs": 12
+        "latencyMs": 10
       },
       {
         "id": "q24",
@@ -1608,7 +1608,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q25",
@@ -1653,7 +1653,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 5,
-        "latencyMs": 12
+        "latencyMs": 10
       },
       {
         "id": "q28",
@@ -1683,7 +1683,7 @@
         "refusalCorrect": 0,
         "topDocId": "generative-ai",
         "topPage": 13,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q30",
@@ -1698,7 +1698,7 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 25,
-        "latencyMs": 12
+        "latencyMs": 11
       },
       {
         "id": "q31",
@@ -1713,7 +1713,7 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 31,
-        "latencyMs": 11
+        "latencyMs": 10
       },
       {
         "id": "q32",
@@ -1728,7 +1728,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 11,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q33",
@@ -1743,7 +1743,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 35,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q34",
@@ -1758,7 +1758,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 22,
-        "latencyMs": 12
+        "latencyMs": 11
       },
       {
         "id": "q35",
@@ -1773,7 +1773,7 @@
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q36",
@@ -1782,13 +1782,13 @@
         "refused": false,
         "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 0.5,
+        "mrr": 0.3333333333333333,
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 13
+        "latencyMs": 8
       },
       {
         "id": "q37",
@@ -1803,7 +1803,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 28,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q38",
@@ -1818,7 +1818,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 41,
-        "latencyMs": 11
+        "latencyMs": 9
       },
       {
         "id": "q39",
@@ -1833,7 +1833,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q40",
@@ -1848,22 +1848,22 @@
         "refusalCorrect": 1,
         "topDocId": "data-science",
         "topPage": 2,
-        "latencyMs": 12
+        "latencyMs": 11
       },
       {
         "id": "q41",
         "question": "إيه مثال على أنظمة التوصية في علم البيانات؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 1,
+        "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 1,
-        "citationCorrect": 1,
+        "mrr": 0.5,
+        "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "data-science",
-        "topPage": 4,
-        "latencyMs": 11
+        "topDocId": "deep-learning",
+        "topPage": 42,
+        "latencyMs": 10
       },
       {
         "id": "q42",
@@ -1878,7 +1878,7 @@
         "refusalCorrect": 1,
         "topDocId": "data-science",
         "topPage": 7,
-        "latencyMs": 10
+        "latencyMs": 8
       },
       {
         "id": "q43",
@@ -1893,7 +1893,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 2,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q44",
@@ -1908,7 +1908,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 24,
-        "latencyMs": 10
+        "latencyMs": 9
       },
       {
         "id": "q45",
@@ -1923,7 +1923,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 35,
-        "latencyMs": 13
+        "latencyMs": 9
       },
       {
         "id": "q46",
@@ -1936,9 +1936,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 4,
-        "latencyMs": 10
+        "topDocId": "large-language-models",
+        "topPage": 18,
+        "latencyMs": 8
       },
       {
         "id": "q47",
@@ -1983,7 +1983,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 36,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q50",
@@ -1997,8 +1997,8 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "big-data",
-        "topPage": 35,
-        "latencyMs": 9
+        "topPage": 41,
+        "latencyMs": 8
       },
       {
         "id": "q51",
@@ -2011,9 +2011,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "neural-networks",
+        "topDocId": "large-language-models",
         "topPage": 24,
-        "latencyMs": 9
+        "latencyMs": 8
       },
       {
         "id": "q52",
@@ -2041,9 +2041,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 1,
-        "latencyMs": 9
+        "topDocId": "large-language-models",
+        "topPage": 6,
+        "latencyMs": 8
       },
       {
         "id": "q54",
@@ -2058,7 +2058,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 37,
-        "latencyMs": 10
+        "latencyMs": 9
       }
     ],
     "hybrid-rerank": [
@@ -2075,7 +2075,7 @@
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
         "topPage": 1,
-        "latencyMs": 12
+        "latencyMs": 14
       },
       {
         "id": "q12",
@@ -2090,7 +2090,7 @@
         "refusalCorrect": 1,
         "topDocId": "artificial-intelligence",
         "topPage": 16,
-        "latencyMs": 14
+        "latencyMs": 13
       },
       {
         "id": "q13",
@@ -2105,7 +2105,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 2,
-        "latencyMs": 11
+        "latencyMs": 12
       },
       {
         "id": "q14",
@@ -2120,21 +2120,21 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 33,
-        "latencyMs": 13
+        "latencyMs": 15
       },
       {
         "id": "q15",
         "question": "إيه التقنية اللي كانت مستخدمة في التعرف على الكلام قبل الشبكات العصبية؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 0,
+        "recallAt1": 1,
         "recallAt5": 1,
-        "mrr": 0.5,
-        "citationCorrect": 0,
+        "mrr": 1,
+        "citationCorrect": 1,
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
-        "topPage": 27,
+        "topPage": 17,
         "latencyMs": 14
       },
       {
@@ -2150,7 +2150,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 49,
-        "latencyMs": 13
+        "latencyMs": 14
       },
       {
         "id": "q17",
@@ -2165,7 +2165,7 @@
         "refusalCorrect": 0,
         "topDocId": "neural-networks",
         "topPage": 11,
-        "latencyMs": 10
+        "latencyMs": 11
       },
       {
         "id": "q18",
@@ -2210,7 +2210,7 @@
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
         "topPage": 6,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q21",
@@ -2225,7 +2225,7 @@
         "refusalCorrect": 0,
         "topDocId": "natural-language-processing",
         "topPage": 1,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q22",
@@ -2255,7 +2255,7 @@
         "refusalCorrect": 1,
         "topDocId": "natural-language-processing",
         "topPage": 2,
-        "latencyMs": 15
+        "latencyMs": 13
       },
       {
         "id": "q24",
@@ -2285,7 +2285,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 3,
-        "latencyMs": 10
+        "latencyMs": 11
       },
       {
         "id": "q26",
@@ -2300,7 +2300,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 7,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q27",
@@ -2315,7 +2315,7 @@
         "refusalCorrect": 1,
         "topDocId": "information-retrieval",
         "topPage": 5,
-        "latencyMs": 12
+        "latencyMs": 13
       },
       {
         "id": "q28",
@@ -2345,7 +2345,7 @@
         "refusalCorrect": 0,
         "topDocId": "generative-ai",
         "topPage": 13,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q30",
@@ -2360,7 +2360,7 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 25,
-        "latencyMs": 15
+        "latencyMs": 16
       },
       {
         "id": "q31",
@@ -2390,7 +2390,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 11,
-        "latencyMs": 14
+        "latencyMs": 13
       },
       {
         "id": "q33",
@@ -2405,7 +2405,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 35,
-        "latencyMs": 13
+        "latencyMs": 12
       },
       {
         "id": "q34",
@@ -2420,7 +2420,7 @@
         "refusalCorrect": 1,
         "topDocId": "big-data",
         "topPage": 22,
-        "latencyMs": 14
+        "latencyMs": 13
       },
       {
         "id": "q35",
@@ -2435,7 +2435,7 @@
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 15
+        "latencyMs": 12
       },
       {
         "id": "q36",
@@ -2450,7 +2450,7 @@
         "refusalCorrect": 1,
         "topDocId": "unsupervised-learning",
         "topPage": 1,
-        "latencyMs": 11
+        "latencyMs": 10
       },
       {
         "id": "q37",
@@ -2465,7 +2465,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 28,
-        "latencyMs": 11
+        "latencyMs": 12
       },
       {
         "id": "q38",
@@ -2495,7 +2495,7 @@
         "refusalCorrect": 1,
         "topDocId": "cloud-computing",
         "topPage": 10,
-        "latencyMs": 12
+        "latencyMs": 11
       },
       {
         "id": "q40",
@@ -2510,22 +2510,22 @@
         "refusalCorrect": 1,
         "topDocId": "data-science",
         "topPage": 2,
-        "latencyMs": 14
+        "latencyMs": 13
       },
       {
         "id": "q41",
         "question": "إيه مثال على أنظمة التوصية في علم البيانات؟",
         "answerable": true,
         "refused": false,
-        "recallAt1": 1,
+        "recallAt1": 0,
         "recallAt5": 1,
-        "mrr": 1,
-        "citationCorrect": 1,
+        "mrr": 0.5,
+        "citationCorrect": 0,
         "answerCorrect": 1,
         "refusalCorrect": 1,
-        "topDocId": "data-science",
-        "topPage": 4,
-        "latencyMs": 13
+        "topDocId": "deep-learning",
+        "topPage": 42,
+        "latencyMs": 12
       },
       {
         "id": "q42",
@@ -2555,7 +2555,7 @@
         "refusalCorrect": 1,
         "topDocId": "large-language-models",
         "topPage": 2,
-        "latencyMs": 14
+        "latencyMs": 12
       },
       {
         "id": "q44",
@@ -2598,8 +2598,8 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 4,
+        "topDocId": "large-language-models",
+        "topPage": 18,
         "latencyMs": 11
       },
       {
@@ -2615,7 +2615,7 @@
         "refusalCorrect": 0,
         "topDocId": "large-language-models",
         "topPage": 6,
-        "latencyMs": 11
+        "latencyMs": 12
       },
       {
         "id": "q48",
@@ -2630,7 +2630,7 @@
         "refusalCorrect": 1,
         "topDocId": "deep-learning",
         "topPage": 12,
-        "latencyMs": 11
+        "latencyMs": 10
       },
       {
         "id": "q49",
@@ -2659,7 +2659,7 @@
         "answerCorrect": 0,
         "refusalCorrect": 1,
         "topDocId": "big-data",
-        "topPage": 35,
+        "topPage": 41,
         "latencyMs": 12
       },
       {
@@ -2673,9 +2673,9 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "neural-networks",
+        "topDocId": "large-language-models",
         "topPage": 24,
-        "latencyMs": 12
+        "latencyMs": 10
       },
       {
         "id": "q52",
@@ -2690,7 +2690,7 @@
         "refusalCorrect": 1,
         "topDocId": "generative-ai",
         "topPage": 10,
-        "latencyMs": 12
+        "latencyMs": 10
       },
       {
         "id": "q53",
@@ -2703,8 +2703,8 @@
         "citationCorrect": 0,
         "answerCorrect": 0,
         "refusalCorrect": 1,
-        "topDocId": "generative-ai",
-        "topPage": 1,
+        "topDocId": "large-language-models",
+        "topPage": 6,
         "latencyMs": 12
       },
       {

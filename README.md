@@ -12,12 +12,12 @@ Everything runs in the browser. There is no server, no API key and no paid servi
 precomputed at build time and the embedding model is downloaded once by the visitor and cached in
 the browser.
 
-The model is multilingual e5 small, fetched from Hugging Face on first visit. The file this build
-asks for (`dtype: q4`) is 399 MB, which is a long wait on a phone. So the page does not wait for it:
-keyword search answers the first question immediately, the model loads in the background, and the
-status line changes to "Semantic search on" when it is ready. Switching `dtype` to `quantized` takes
-that download to 118 MB and `q4f16` to 205 MB, at some cost in retrieval quality that the numbers
-below have not measured yet.
+The model is multilingual e5 small, fetched from Hugging Face on first visit. This build asks for
+the 8-bit file (`dtype: q8`, 118 MB), which is the smallest one this model actually ships that keeps
+its retrieval quality: the 4-bit ONNX file in the same repo is 399 MB, larger than the 8-bit one, so
+it buys nothing. Even so, 118 MB is a long wait on a phone, so the page does not wait for it: keyword
+search answers the first question immediately, the model loads in the background, and the status line
+changes to "Semantic search on" when it is ready.
 
 ![The chat, answering an Arabic question with two page citations](docs/screenshot-live-answer.png)
 
@@ -89,9 +89,9 @@ dev split of 10 questions and never on the test split. Rebuild with `npm run eva
 | Configuration | Recall@1 | Recall@5 | MRR | p50 latency |
 | --- | --- | --- | --- | --- |
 | BM25 only | 68.6% | 94.3% | 0.780 | <1 ms |
-| Dense only (e5-small, 4-bit) | 62.9% | 94.3% | 0.755 | 10 ms |
-| Hybrid (BM25 + dense, RRF) | 68.6% | **97.1%** | **0.817** | 10 ms |
-| Hybrid + learned rerank (served) | **71.4%** | 91.4% | 0.814 | 13 ms |
+| Dense only (e5-small, 8-bit) | 68.6% | 97.1% | 0.795 | 9 ms |
+| Hybrid (BM25 + dense, RRF) | 68.6% | **97.1%** | **0.805** | 9 ms |
+| Hybrid + learned rerank (served) | **71.4%** | 91.4% | 0.814 | 12 ms |
 
 End-to-end behaviour of the served configuration:
 
@@ -112,9 +112,10 @@ Notes on the numbers, because they are not all flattering:
   It scored **worse** than plain fusion on this corpus (Recall@1 54.3% against 71.4%): the quantised
   model produced very low scores for genuinely relevant Arabic pages. It is still in the repo
   (`RERANK_STRATEGY=cross-encoder`) and reported honestly rather than deleted.
-- The 4-bit embedding model costs about 5 points of Recall@1 against 8-bit, and was chosen so the
-  demo can load on a phone (~30 MB instead of ~118 MB). `EMBEDDING_DTYPE=q8 npm run index && npm run eval`
-  reproduces the 8-bit numbers.
+- The served model is the 8-bit quantised file (118 MB). The 4-bit file published for this model is
+  399 MB, bigger than the 8-bit one, and in an earlier build it cost about 5 points of dense
+  Recall@1 (62.9% against 68.6%) for a larger download. `EMBEDDING_DTYPE=q4 npm run index && npm run
+  eval` reproduces those numbers; every figure in this README comes from the served configuration.
 - 8.6% of answerable questions are refused. That is the deliberate trade for refusing 88.9% of
   questions the corpus cannot answer; the threshold is a slider in the UI so the trade is visible.
 
