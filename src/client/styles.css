@@ -10,7 +10,7 @@
   --red-soft: rgba(192, 57, 43, 0.14);
   --ok: #4f9d69;
   --radius: 14px;
-  font-family: 'Noto Sans Arabic', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'Noto Sans Arabic', 'Noto Naskh Arabic', Tahoma, sans-serif;
 }
 
 * { box-sizing: border-box; }
